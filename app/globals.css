@@ -233,4 +233,100 @@ a {
     @apply grid gap-6 rounded-lg border border-white/10 bg-white/[0.064] p-6 backdrop-blur-xl md:grid-cols-[1fr_auto] md:items-center;
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.12), 0 28px 80px rgba(0,0,0,0.28);
   }
+
+  .security-hero {
+    @apply relative flex min-h-[calc(100vh-74px)] items-center px-5 py-16 sm:px-6 sm:py-24 lg:px-8;
+  }
+
+  .hero-copy {
+    @apply mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg;
+  }
+
+  .status-pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.055] px-3 py-2 text-xs font-semibold text-slate-200;
+  }
+
+  .status-pill svg {
+    @apply text-emerald-300;
+  }
+
+  .security-console {
+    @apply rounded-lg border border-emerald-300/20 bg-black/35 p-4 backdrop-blur-xl;
+    box-shadow: 0 30px 90px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.12);
+  }
+
+  .console-header {
+    @apply flex items-center justify-between border-b border-white/10 pb-4 text-xs font-bold uppercase text-slate-400;
+    letter-spacing: 0.18em;
+  }
+
+  .console-screen {
+    @apply my-5 rounded-lg border border-white/10 bg-emerald-300/[0.07] p-5;
+  }
+
+  .console-screen span {
+    @apply mt-4 block text-xs font-bold uppercase text-electric;
+    letter-spacing: 0.16em;
+  }
+
+  .console-screen strong {
+    @apply mt-2 block text-2xl text-white;
+  }
+
+  .console-row {
+    @apply grid grid-cols-[42px_1fr_16px] items-center gap-3 rounded-lg border border-white/10 bg-white/[0.045] p-4 transition;
+  }
+
+  .console-row:hover {
+    @apply border-emerald-300/45 bg-emerald-300/[0.08];
+  }
+
+  .console-row > span {
+    @apply text-xs font-bold text-emerald-300;
+  }
+
+  .console-row strong {
+    @apply block text-sm text-white;
+  }
+
+  .console-row small {
+    @apply mt-1 block text-xs leading-5 text-slate-400;
+  }
+
+  .security-section {
+    @apply px-5 py-14 sm:px-6 lg:px-8;
+  }
+
+  .audit-grid {
+    @apply mt-8 grid gap-4 md:grid-cols-3;
+  }
+
+  .audit-grid article {
+    @apply rounded-lg border border-white/10 bg-white/[0.045] p-5;
+  }
+
+  .audit-grid span {
+    @apply mb-8 block h-1 w-16 rounded-full bg-emerald-300;
+  }
+
+  .audit-grid h3 {
+    @apply text-xl font-semibold text-white;
+  }
+
+  .audit-grid p,
+  .protocol-list p {
+    @apply mt-3 text-sm leading-7 text-slate-300;
+  }
+
+  .protocol-list {
+    @apply grid gap-3;
+  }
+
+  .protocol-list div {
+    @apply grid grid-cols-[54px_1fr] gap-4 rounded-lg border border-white/10 bg-black/25 p-4;
+  }
+
+  .protocol-list span {
+    @apply text-lg font-bold text-electric;
+  }
 }

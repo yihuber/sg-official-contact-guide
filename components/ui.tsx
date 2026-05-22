@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, ExternalLink, Globe2, RadioTower, ShieldCheck } from "lucide-react";
+import { ArrowRight, CheckCircle2, ExternalLink, Globe2, RadioTower, ShieldCheck } from "lucide-react";
 import { contactLinks, site } from "@/lib/site-data";
 
 export function JsonLd({ data }: { data: unknown }) {
@@ -21,6 +21,15 @@ export function BrandMark() {
 
 export function PageShell({ children }: { children: React.ReactNode }) {
   return <main>{children}</main>;
+}
+
+export function StatusPill({ children }: { children: React.ReactNode }) {
+  return (
+    <span className="status-pill">
+      <CheckCircle2 size={14} />
+      {children}
+    </span>
+  );
 }
 
 export function Hero() {
